@@ -1,5 +1,5 @@
-# Kidou-Senshi-Gundam-AGE-Cosmic-Drive
-Kidou Senshi Gundam AGE Cosmic Drive (English Patched v1.0)
+# Kidou-Senshi-Gundam-AGE-Cosmic-Drive PSP
+Kidou Senshi Gundam AGE Cosmic Drive PSP
 
 ## Project Status
 
